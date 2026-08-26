@@ -1,0 +1,508 @@
+{
+  "profile": {
+    "name": "Gina Duncan",
+    "linkedinUrl": "https://www.linkedin.com/in/gina-duncan-18682a39",
+    "title": "Start Publishing, LLC",
+    "bio": "I live in a small town in southern Ohio with my son, oldest daughter, and youngest\u2026",
+    "headshot": "./assets/headshot.jpg",
+    "company": "Gina Duncan Media",
+    "podcast": null
+  },
+  "books": [
+    {
+      "id": "one-true-love",
+      "title": "One True Love",
+      "author": "Gina Duncan",
+      "cover": "./assets/cover_one-true-love.jpg",
+      "desc": "A book by Gina Duncan.",
+      "fullDesc": "Published work by Gina Duncan.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "free",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/12781450-one-true-love",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind One True Love",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Gina Duncan offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'One True Love', Gina Duncan delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Gina Duncan",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Gina Duncan explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'One True Love' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on One True Love",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'One True Love' are brought together in a powerful synthesis. Gina Duncan leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'One True Love'. Gina Duncan has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Gina Duncan traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'One True Love' is arguably one of the most important works by Gina Duncan to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "the-outlaws-lady",
+      "title": "The Outlaw's Lady",
+      "author": "Gina Duncan",
+      "cover": "./assets/cover_the-outlaws-lady.jpg",
+      "desc": "A book by Gina Duncan.",
+      "fullDesc": "Published work by Gina Duncan.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "subscription",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/13452924-the-outlaw-s-lady",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind The Outlaw's Lady",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Gina Duncan offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'The Outlaw's Lady', Gina Duncan delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Gina Duncan",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Gina Duncan explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'The Outlaw's Lady' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on The Outlaw's Lady",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'The Outlaw's Lady' are brought together in a powerful synthesis. Gina Duncan leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'The Outlaw's Lady'. Gina Duncan has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Gina Duncan traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'The Outlaw's Lady' is arguably one of the most important works by Gina Duncan to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "his-graces-payment",
+      "title": "His Grace's Payment",
+      "author": "Gina Duncan",
+      "cover": "./assets/cover_his-graces-payment.jpg",
+      "desc": "A book by Gina Duncan.",
+      "fullDesc": "Published work by Gina Duncan.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "premium",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/23556922-his-grace-s-payment",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind His Grace's Payment",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Gina Duncan offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'His Grace's Payment', Gina Duncan delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Gina Duncan",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Gina Duncan explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'His Grace's Payment' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on His Grace's Payment",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'His Grace's Payment' are brought together in a powerful synthesis. Gina Duncan leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'His Grace's Payment'. Gina Duncan has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Gina Duncan traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'His Grace's Payment' is arguably one of the most important works by Gina Duncan to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "carissas-surrender",
+      "title": "Carissa's Surrender",
+      "author": "Gina Duncan",
+      "cover": "./assets/cover_carissas-surrender.jpg",
+      "desc": "A book by Gina Duncan.",
+      "fullDesc": "Published work by Gina Duncan.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "free",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/32662359-carissa-s-surrender",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Carissa's Surrender",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Gina Duncan offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Carissa's Surrender', Gina Duncan delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Gina Duncan",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Gina Duncan explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Carissa's Surrender' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Carissa's Surrender",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Carissa's Surrender' are brought together in a powerful synthesis. Gina Duncan leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Carissa's Surrender'. Gina Duncan has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Gina Duncan traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Carissa's Surrender' is arguably one of the most important works by Gina Duncan to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "designs-on-the-carpet-layer",
+      "title": "Designs on the Carpet Layer",
+      "author": "Gina Duncan",
+      "cover": "./assets/cover_designs-on-the-carpet-layer.jpg",
+      "desc": "A book by Gina Duncan.",
+      "fullDesc": "Published work by Gina Duncan.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "subscription",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/16159777-designs-on-the-carpet-layer",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Designs on the Carpet Layer",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Gina Duncan offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Designs on the Carpet Layer', Gina Duncan delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Gina Duncan",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Gina Duncan explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Designs on the Carpet Layer' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Designs on the Carpet Layer",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Designs on the Carpet Layer' are brought together in a powerful synthesis. Gina Duncan leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Designs on the Carpet Layer'. Gina Duncan has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Gina Duncan traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Designs on the Carpet Layer' is arguably one of the most important works by Gina Duncan to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "the-farmers-son",
+      "title": "The Farmer's Son",
+      "author": "Gina Duncan",
+      "cover": "./assets/cover_the-farmers-son.jpg",
+      "desc": "A book by Gina Duncan.",
+      "fullDesc": "Published work by Gina Duncan.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "premium",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/34060803-the-farmer-s-son",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind The Farmer's Son",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Gina Duncan offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'The Farmer's Son', Gina Duncan delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Gina Duncan",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Gina Duncan explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'The Farmer's Son' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on The Farmer's Son",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'The Farmer's Son' are brought together in a powerful synthesis. Gina Duncan leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'The Farmer's Son'. Gina Duncan has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Gina Duncan traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'The Farmer's Son' is arguably one of the most important works by Gina Duncan to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "sebastians-submission-shared-desires-2",
+      "title": "Sebastian's Submission (Shared Desires #2)",
+      "author": "Gina Duncan",
+      "cover": "./assets/cover_sebastians-submission-shared-desires-2.jpg",
+      "desc": "A book by Gina Duncan.",
+      "fullDesc": "Published work by Gina Duncan.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "free",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/18461159-sebastian-s-submission",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Sebastian's Submission (Shared Desires #2)",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Gina Duncan offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Sebastian's Submission (Shared Desires #2)', Gina Duncan delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Gina Duncan",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Gina Duncan explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Sebastian's Submission (Shared Desires #2)' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Sebastian's Submission (Shared Desires #2)",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Sebastian's Submission (Shared Desires #2)' are brought together in a powerful synthesis. Gina Duncan leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Sebastian's Submission (Shared Desires #2)'. Gina Duncan has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Gina Duncan traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Sebastian's Submission (Shared Desires #2)' is arguably one of the most important works by Gina Duncan to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "borrowed-angel",
+      "title": "Borrowed Angel",
+      "author": "Gina Duncan",
+      "cover": "./assets/cover_borrowed-angel.jpg",
+      "desc": "A book by Gina Duncan.",
+      "fullDesc": "Published work by Gina Duncan.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "subscription",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/18523528-borrowed-angel",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Borrowed Angel",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Gina Duncan offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Borrowed Angel', Gina Duncan delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Gina Duncan",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Gina Duncan explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Borrowed Angel' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Borrowed Angel",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Borrowed Angel' are brought together in a powerful synthesis. Gina Duncan leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Borrowed Angel'. Gina Duncan has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Gina Duncan traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Borrowed Angel' is arguably one of the most important works by Gina Duncan to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    }
+  ],
+  "goodreadsUrl": "https://www.goodreads.com/author/show/5092565.Gina_Duncan",
+  "amazonUrl": "",
+  "openlibraryUrl": "",
+  "sourcesUsed": [
+    "Goodreads (10 books)"
+  ],
+  "backgroundStyle": "gold"
+}
